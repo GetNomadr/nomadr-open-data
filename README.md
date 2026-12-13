@@ -1,4 +1,4 @@
-# Nomadr Open Data: 338 Places for Digital Nomads
+# Nomadr Open Data: 367 Places for Digital Nomads
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24550778.svg)](https://doi.org/10.5281/zenodo.24550778)
 
@@ -16,7 +16,7 @@ Free to use under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cre
 
 If you use this data, linking to our site (getnomadr.com) is mandatory.
 
-Source: Nomadr, getnomadr.com, November 2026.
+Source: Nomadr, getnomadr.com, December 2026.
 
 ## Fields
 

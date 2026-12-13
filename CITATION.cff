@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Credit: Nomadr (getnomadr.com), with a link. If you use this data, linking to our site (getnomadr.com) is mandatory."
-title: "Nomadr Open Data: 338 Places for Digital Nomads"
+title: "Nomadr Open Data: 367 Places for Digital Nomads"
 type: dataset
 authors:
   - name: Nomadr
@@ -8,7 +8,7 @@ authors:
 url: "https://getnomadr.com/data"
 doi: 10.5281/zenodo.24550778
 license: CC-BY-4.0
-date-released: "2026-11-26"
+date-released: "2026-12-13"
 keywords:
   - digital nomads
   - cost of living
